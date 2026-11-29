@@ -11,6 +11,9 @@ All notable changes to this project are documented here. The format follows
   sha256sum instead of a Python RUN heredoc, which hadolint cannot parse. sdlc's containerfile-lint now fails a Containerfile it cannot read
   (crunchtools/sdlc#240), so the heredoc would have failed every PR check and
   the release image job.
+- `data_collector.__version__` is gone. Nothing read it, and the release
+  commit moves pyproject's version but not that literal, so it went stale and
+  failed gourmand's version-consistency check on the 0.6.1 release PR.
 
 ## [0.6.0] - 2026-11-24
 
