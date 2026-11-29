@@ -6,6 +6,8 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.6.1] - 2026-11-29
+
 ### Fixed
 - The Claude Code builder stage fetches and verifies the binary with curl and
   sha256sum instead of a Python RUN heredoc, which hadolint cannot parse. sdlc's containerfile-lint now fails a Containerfile it cannot read
