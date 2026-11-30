@@ -24,7 +24,7 @@ RUN curl -fsSL --max-time 300 -o /claude \
     && chmod 0700 /claude \
     && /claude --version
 
-FROM quay.io/crunchtools/trentina:6.25.0
+FROM quay.io/crunchtools/trentina:6.34.0
 
 LABEL maintainer="maintainer@crunchtools.com"
 LABEL description="Collects documents from hostile feeds and records Trentina's verdict on each"

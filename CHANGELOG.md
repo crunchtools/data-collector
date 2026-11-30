@@ -6,6 +6,12 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Security
+- Base image moved from `trentina:6.25.0` to `trentina:6.34.0` (a2064). From
+  6.32.0, Trentina builds OpenCV with `-DWITH_FFMPEG=OFF`, so the image no
+  longer carries the bundled ffmpeg 8.1.1 and its critical CVE-2026-135736,
+  which kept the fleet CVE check CRITICAL.
+
 ## [0.6.1] - 2026-11-29
 
 ### Fixed
