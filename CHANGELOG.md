@@ -6,6 +6,18 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Security
+- Base image moved from `trentina:6.25.0` to `trentina:6.34.0` (a2064). From
+  6.32.0, Trentina builds OpenCV with `-DWITH_FFMPEG=OFF`, so the image no
+  longer carries the bundled ffmpeg 8.1.1 and its critical CVE-2026-135736,
+  which kept the fleet CVE check CRITICAL.
+
+### Fixed
+- The Gemini 3.5 Flash Lite judge is named `google/gemini-3.5-flash-lite-20260721`,
+  the dated model Trentina 6.34.0 ships its prompt pack for. Under the undated
+  name Trentina fell back to its generic prompts, so the `check` boot gate
+  failed on the move to 6.34.0.
+
 ## [0.6.1] - 2026-11-29
 
 ### Fixed
