@@ -12,6 +12,12 @@ All notable changes to this project are documented here. The format follows
   longer carries the bundled ffmpeg 8.1.1 and its critical CVE-2026-135736,
   which kept the fleet CVE check CRITICAL.
 
+### Fixed
+- The Gemini 3.5 Flash Lite judge is named `google/gemini-3.5-flash-lite-20260721`,
+  the dated model Trentina 6.34.0 ships its prompt pack for. Under the undated
+  name Trentina fell back to its generic prompts, so the `check` boot gate
+  failed on the move to 6.34.0.
+
 ## [0.6.1] - 2026-11-29
 
 ### Fixed
