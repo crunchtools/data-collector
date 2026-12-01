@@ -6,6 +6,8 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.6.2] - 2026-12-01
+
 ### Security
 - Base image moved from `trentina:6.25.0` to `trentina:6.34.0` (a2064). From
   6.32.0, Trentina builds OpenCV with `-DWITH_FFMPEG=OFF`, so the image no
